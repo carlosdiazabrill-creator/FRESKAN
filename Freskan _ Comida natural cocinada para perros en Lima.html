@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Freskan | Comida natural cocinada para perros en Lima</title>
+<meta name="description" content="Comida natural cocinada para perros, porcionada según su peso, edad y actividad. Suscripción con entrega cada 14 días en Lima Moderna.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF6EA;--surface:#fff;--text:#1F2A1E;--muted:#56624F;--green:#2F7D4F;--soft:#E3F0E4;--orange:#F08A24;--on-o:#1F1300;--line:#E4DCC6;--fur:#E2A860;--ear:#A8692F;--snout:#F6E3C0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141C16;--surface:#1D2820;--text:#F1EEE2;--muted:#B5C0AD;--green:#6CC28A;--soft:#223A2A;--orange:#F5A04A;--line:#33443A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141C16;--surface:#1D2820;--text:#F1EEE2;--muted:#B5C0AD;--green:#6CC28A;--soft:#223A2A;--orange:#F5A04A;--line:#33443A;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{height:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 "Nunito",system-ui,sans-serif}
+h1,h2,h3{font-family:"Fredoka","Nunito",system-ui,sans-serif;line-height:1.1;margin:0 0 .5em;font-weight:600}
+h1{font-size:clamp(2.3rem,7vw,4rem)}h2{font-size:clamp(1.7rem,4.5vw,2.4rem)}h3{font-size:1.25rem}
+p{margin:0 0 1em;max-width:62ch}a{color:var(--green)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:62px}
+.logo{display:flex;align-items:center;gap:8px;font:700 1.5rem "Fredoka",sans-serif;color:var(--green);text-decoration:none}
+.logo svg{width:34px;height:34px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:4px}
+nav a{color:var(--text);text-decoration:none;font-weight:700;font-size:.93rem;white-space:nowrap;padding:8px 14px;border-radius:99px}
+nav a:hover{background:var(--soft)}nav a.on{background:var(--green);color:var(--bg)}
+.btn{display:inline-block;border:0;border-radius:99px;background:var(--orange);color:var(--on-o);font:700 1rem "Nunito",sans-serif;padding:13px 26px;cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.07)}.btn.alt{background:transparent;color:var(--green);border:2px solid var(--green)}
+main section[hidden]{display:none}
+.view{padding:44px 0 70px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center}
+.lead{font-size:1.2rem;color:var(--muted)}
+.art{background:var(--soft);border-radius:40px;padding:20px;display:flex;justify-content:center}
+.art svg{width:100%;max-width:380px;height:auto}
+.pill{display:inline-block;background:var(--soft);color:var(--green);border-radius:99px;padding:6px 14px;font-weight:700;font-size:.9rem;margin:0 8px 8px 0}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:22px}
+.card.f{border:2px solid var(--orange)}
+.card svg.ic{width:100%;height:110px;margin-bottom:10px}
+.price{font:600 2rem "Fredoka",sans-serif;color:var(--green)}.price small{font:400 1rem "Nunito",sans-serif;color:var(--muted)}
+.band{background:var(--soft);padding:44px 0;margin-top:44px}
+.wiz{max-width:640px;margin:0 auto;background:var(--surface);border:2px solid var(--green);border-radius:30px;padding:28px}
+.bar{height:10px;background:var(--soft);border-radius:99px;overflow:hidden;margin:8px 0 6px}
+.bar i{display:block;height:100%;background:var(--green);border-radius:99px;transition:width .3s}
+.cnt{color:var(--muted);font-size:.9rem;margin-bottom:14px}
+label.l{display:block;font-weight:700;margin:14px 0 6px}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+input[type=range]{width:100%;accent-color:var(--green)}
+.ch-row{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.ch{border:2px solid var(--line);background:var(--bg);color:var(--text);border-radius:18px;padding:12px;font:700 .98rem "Nunito",sans-serif;cursor:pointer;text-align:center}
+.ch small{display:block;font-weight:400;color:var(--muted)}.ch svg{display:block;margin:0 auto 6px;width:64px;height:56px}
+.ch[aria-pressed=true]{border-color:var(--green);background:var(--soft)}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+.err{color:#B3261E;font-weight:700;min-height:1.4em;margin:10px 0 0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .err{color:#FF8A80}}
+.big{font:600 2.6rem "Fredoka",sans-serif;color:var(--green);line-height:1}
+.sum{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}details p{margin:10px 0 0}
+.note{font-size:.9rem;color:var(--muted)}
+footer{background:var(--green);color:#fff;padding:36px 0 30px}footer p{max-width:none;margin:0 0 .6em}footer a{color:#fff}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.logo span{display:none}}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="dog" viewBox="0 0 120 120"><ellipse cx="22" cy="50" rx="16" ry="30" transform="rotate(12 22 50)" style="fill:var(--ear)"/><ellipse cx="98" cy="50" rx="16" ry="30" transform="rotate(-12 98 50)" style="fill:var(--ear)"/><circle cx="60" cy="60" r="38" style="fill:var(--fur)"/><ellipse cx="60" cy="76" rx="20" ry="15" style="fill:var(--snout)"/><circle cx="46" cy="55" r="5" fill="#1F2A1E"/><circle cx="74" cy="55" r="5" fill="#1F2A1E"/><ellipse cx="60" cy="68" rx="7" ry="5" fill="#1F2A1E"/><path d="M60 73v5M52 79q8 7 16 0" stroke="#1F2A1E" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M54 82q6 13 12 0z" fill="#F0707A"/></symbol>
+<symbol id="bowl" viewBox="0 0 120 90"><path d="M8 40h104q-4 40-52 44Q12 80 8 40z" style="fill:var(--c1,#2F7D4F)"/><ellipse cx="60" cy="40" rx="52" ry="12" style="fill:var(--c2,#F6E3C0)"/><circle cx="40" cy="36" r="9" style="fill:var(--t1,#F08A24)"/><circle cx="62" cy="33" r="8" style="fill:var(--t2,#7FBF6A)"/><circle cx="82" cy="37" r="8" style="fill:var(--t3,#C98B5A)"/></symbol>
+</svg>
+
+<header><div class="wrap">
+<a class="logo" href="#inicio"><svg><use href="#dog"/></svg><span>Freskan</span></a>
+<nav aria-label="Principal" id="nav"><a href="#inicio">Inicio</a><a href="#arma-tu-plan">Arma tu plan</a><a href="#planes">Planes</a><a href="#recetas">Recetas</a><a href="#nosotros">Nosotros</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+
+<main>
+<section class="view" id="v-inicio"><div class="wrap">
+<div class="hero"><div>
+<h1>Comida de verdad, colita feliz.</h1>
+<p class="lead">Comida natural cocinada y porcionada según el peso, la edad y la actividad de tu perro. La llevamos congelada a tu casa cada 14 días en Lima Moderna.</p>
+<p><a class="btn" href="#arma-tu-plan">Arma el plan de tu perro</a> <a class="btn alt" href="#recetas">Ver recetas</a></p>
+<span class="pill">Cocinada, no cruda</span><span class="pill">Porción calculada</span><span class="pill">Pausa cuando quieras</span><span class="pill">Yape, Plin y tarjeta</span>
+</div>
+<div class="art"><svg viewBox="0 0 300 260" role="img" aria-label="Ilustración de un perro feliz con su plato de comida"><use href="#dog" x="70" y="0" width="160" height="160"/><use href="#bowl" x="85" y="150" width="130" height="98"/><path d="M30 60q-14-26 6-40q14 22-6 40z" fill="#7FBF6A"/><path d="M262 90q18-24 2-42q-18 20-2 42z" fill="#7FBF6A"/><circle cx="256" cy="200" r="10" fill="#F08A24"/><circle cx="40" cy="190" r="8" fill="#F08A24"/></svg></div></div>
+</div>
+<div class="band"><div class="wrap"><h2>Cómo funciona</h2><div class="grid">
+<div class="card"><h3>1. Cuéntanos de tu perro</h3><p>Siete pasos cortos: tamaño, edad, actividad y gustos.</p></div>
+<div class="card"><h3>2. Recibe su plan</h3><p>Calculamos la porción diaria y te sugerimos el plan ideal.</p></div>
+<div class="card"><h3>3. Lo cocinamos y te lo llevamos</h3><p>Porciones con su nombre, congeladas, en tu puerta cada 14 días.</p></div></div></div></div>
+</section>
+
+<section class="view" id="v-arma-tu-plan" hidden><div class="wrap">
+<div class="wiz" aria-live="polite"><h2>Arma el plan de tu perro</h2>
+<div class="bar"><i id="prog"></i></div><div class="cnt" id="cnt"></div>
+<div id="qbody"></div><p class="err" id="qerr" role="alert"></p>
+<div class="nav"><button class="btn alt" id="back" type="button">Atrás</button><button class="btn" id="next" type="button">Siguiente</button></div></div>
+</div></section>
+
+<section class="view" id="v-planes" hidden><div class="wrap">
+<h2>Planes y precios</h2><p>Empieza con la prueba de 7 días. Si a tu perro no le gusta, te devolvemos tu dinero.</p>
+<div class="grid">
+<div class="card f"><svg class="ic" viewBox="0 0 120 90"><use href="#bowl"/></svg><h3>Plan Prueba</h3><div class="price">S/ 69 <small>7 días</small></div><p>Envío gratis en Lima Moderna.</p><a class="btn" href="#arma-tu-plan">Probar</a></div>
+<div class="card"><svg class="ic" viewBox="0 0 120 120" style="height:90px"><use href="#dog" width="70" height="70" x="25" y="25"/></svg><h3>Plan Mini</h3><div class="price">S/ 259 <small>al mes</small></div><p>Perros de hasta 10 kg.</p><a class="btn alt" href="#arma-tu-plan">Elegir</a></div>
+<div class="card"><svg class="ic" viewBox="0 0 120 120" style="height:90px"><use href="#dog" width="90" height="90" x="15" y="15"/></svg><h3>Plan Medio</h3><div class="price">S/ 399 <small>al mes</small></div><p>Perros de 10 a 25 kg.</p><a class="btn alt" href="#arma-tu-plan">Elegir</a></div>
+<div class="card"><svg class="ic" viewBox="0 0 120 120" style="height:90px"><use href="#dog" width="114" height="114" x="3" y="3"/></svg><h3>Plan Grande</h3><div class="price">Desde S/ 549 <small>al mes</small></div><p>Más de 25 kg, previa evaluación.</p><a class="btn alt" href="#arma-tu-plan">Elegir</a></div>
+</div><p class="note" style="margin-top:16px">Pausa, salta una entrega o cambia de receta cuando quieras, sin penalidad.</p></div></section>
+
+<section class="view" id="v-recetas" hidden><div class="wrap">
+<h2>Nuestras recetas</h2><p>Ingredientes de grado humano, cocidos a baja temperatura. Elige una para ver qué lleva.</p>
+<div class="tabs" id="rtabs"></div><div class="card" id="rbody"></div>
+<p class="note" style="margin-top:16px">Recetas en desarrollo con asesoría veterinaria. La tabla nutricional se publicará con el lanzamiento.</p></div></section>
+
+<section class="view" id="v-nosotros" hidden><div class="wrap"><h2>Nosotros</h2>
+<p>Freskan nació de una idea simple: tu perro es parte de la familia y merece comida de verdad, pero cocinar todos los días no cabe en una rutina de trabajo.</p>
+<p>Somos estudiantes de la Universidad de Lima y desarrollamos Freskan como proyecto del curso Taller de Marketing Digital. Estamos en fase piloto.</p>
+<div class="grid"><div class="card"><h3>Cocida, no cruda</h3><p>Cocción a baja temperatura que reduce los riesgos de manipular carne cruda.</p></div><div class="card"><h3>Porción a medida</h3><p>Según peso, edad y actividad de cada perro.</p></div><div class="card"><h3>Transparencia</h3><p>Sabes exactamente qué ingredientes lleva cada receta.</p></div></div></div></section>
+
+<section class="view" id="v-preguntas" hidden><div class="wrap"><h2>Preguntas frecuentes</h2>
+<details><summary>¿Cabe en mi congeladora?</summary><p>Las porciones vienen en bolsas individuales y planas, pensadas para guardarse sin ocupar mucho espacio.</p></details>
+<details><summary>¿Y si a mi perro no le gusta?</summary><p>El Plan Prueba tiene garantía: si no le gusta, te devolvemos tu dinero.</p></details>
+<details><summary>¿Cómo hago la transición desde la croqueta?</summary><p>Incluimos una guía de 7 días y te acompañamos por WhatsApp.</p></details>
+<details><summary>¿Dónde entregan?</summary><p>Miraflores, San Isidro, Surco, San Borja, La Molina, Barranco, Jesús María, Lince, Magdalena, Pueblo Libre, San Miguel y Surquillo.</p></details>
+<details><summary>¿Puedo pausar o cancelar?</summary><p>Sí, desde la web o por WhatsApp, cuando quieras.</p></details>
+<details><summary>¿Cómo pago?</summary><p>Con Yape, Plin o tarjeta.</p></details></div></section>
+
+<section class="view" id="v-contacto" hidden><div class="wrap"><h2>Escríbenos</h2>
+<div class="wiz" style="margin:0"><label class="l" for="mot">¿Sobre qué quieres hablar?</label>
+<select id="mot"><option>Quiero probar el Plan Prueba</option><option>Tengo dudas sobre las recetas</option><option>Quiero saber si llegan a mi distrito</option><option>Otro tema</option></select>
+<label class="l" for="msg">Tu mensaje (opcional)</label><textarea id="msg" rows="3"></textarea>
+<p style="margin-top:16px"><a class="btn" id="wa" target="_blank" rel="noopener" href="#contacto">Enviar por WhatsApp</a></p></div>
+<p class="note" style="margin-top:14px">Correo: hola@freskan.pe · Cobertura: Lima Moderna</p></div></section>
+</main>
+
+<footer><div class="wrap"><p><strong>Freskan</strong> · Comida de verdad, colita feliz.</p>
+<p>Proyecto académico del curso Taller de Marketing Digital, Universidad de Lima. Sitio en fase piloto: aún no realizamos ventas ni entregas.</p>
+<p><a href="#contacto">Políticas de envío y devoluciones</a> · <a href="#contacto">Privacidad</a> · <a href="#contacto">Libro de Reclamaciones</a></p></div></footer>
+
+<script>
+var WA="51999999999",VIEWS=["inicio","arma-tu-plan","planes","recetas","nosotros","preguntas","contacto"];
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function wa(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t)}
+function route(){var h=location.hash.slice(1);if(VIEWS.indexOf(h)<0)h="inicio";
+ VIEWS.forEach(function(v){$("v-"+v).hidden=v!==h});
+ [].forEach.call($("nav").children,function(a){a.className=a.getAttribute("href")==="#"+h?"on":""});window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);route();
+$("mot").onchange=$("msg").oninput=function(){$("wa").href=wa("Hola Freskan. "+$("mot").value+". "+$("msg").value)};$("mot").onchange();
+
+/* Recetas */
+var R=[{k:"Pollo con zapallo",c:["#2F7D4F","#F6E3C0","#F08A24","#7FBF6A","#E8C27A"],i:["Pollo","Zapallo","Zanahoria","Arroz integral"],t:"Suave y fácil de digerir. Ideal para empezar la transición."},
+{k:"Res con verduras",c:["#8A4B2A","#F2D9B5","#C0392B","#7FBF6A","#E39B4A"],i:["Res","Vainitas","Espinaca","Camote"],t:"Rica en proteína y hierro. Para perros activos."},
+{k:"Pavo con quinua",c:["#3C6E8F","#F6E3C0","#7FBF6A","#E8C27A","#F08A24"],i:["Pavo","Quinua","Brócoli","Calabacín"],t:"Ligera y baja en grasa. Buena para controlar el peso."}],rs=0;
+function rr(){$("rtabs").innerHTML=R.map(function(r,n){return '<button class="ch" style="width:auto;padding:10px 18px" data-r="'+n+'" aria-pressed="'+(n===rs)+'">'+r.k+'</button>'}).join("");
+ var r=R[rs];$("rbody").innerHTML='<div class="grid" style="align-items:center"><svg viewBox="0 0 120 90" style="width:100%;max-width:260px;margin:auto;--c1:'+r.c[0]+';--c2:'+r.c[1]+';--t1:'+r.c[2]+';--t2:'+r.c[3]+';--t3:'+r.c[4]+'"><use href="#bowl"/></svg><div><h3>'+r.k+'</h3><p>'+r.t+'</p>'+r.i.map(function(x){return '<span class="pill">'+x+'</span>'}).join("")+'<p><a class="btn" href="#arma-tu-plan">Armar mi plan</a></p></div></div>'}
+$("rtabs").onclick=function(e){var b=e.target.closest("[data-r]");if(b){rs=+b.dataset.r;rr()}};rr();
+
+/* Asistente por pasos */
+var d,step,N=7;function reset(){d={nombre:"",raza:"",peso:15,edad:"adulto",act:"medio",sens:[],come:"Croqueta",prot:0,modo:"prueba",mail:"",cel:""};step=0}reset();
+function ch(name,val,label,sub,svg,on){return '<button type="button" class="ch" data-n="'+name+'" data-v="'+esc(val)+'" aria-pressed="'+on+'">'+(svg||"")+label+(sub?'<small>'+sub+'</small>':"")+'</button>'}
+function dogsvg(s){return '<svg viewBox="0 0 120 120"><use href="#dog" width="'+s+'" height="'+s+'" x="'+(60-s/2)+'" y="'+(60-s/2)+'"/></svg>'}
+function plan(){var k=+d.peso;return k<=10?["Plan Mini","S/ 259 al mes"]:k<=25?["Plan Medio","S/ 399 al mes"]:["Plan Grande","desde S/ 549 al mes, previa evaluación"]}
+function render(){$("qerr").textContent="";var last=step===N;
+ $("prog").style.width=(Math.min(step+1,N)/N*100)+"%";$("cnt").textContent=last?"¡Listo!":"Paso "+(step+1)+" de "+N;
+ $("back").style.visibility=(step===0||last)?"hidden":"visible";$("next").style.display=last?"none":"inline-block";
+ $("next").textContent=step===N-1?"Ver el plan de mi perro":"Siguiente";var h="";
+ if(step===0)h='<label class="l" for="n">¿Cómo se llama tu perro?</label><input type="text" id="n" value="'+esc(d.nombre)+'" autocomplete="off"><label class="l" for="r">¿Qué raza es? (opcional)</label><input type="text" id="r" value="'+esc(d.raza)+'" autocomplete="off">';
+ if(step===1){var p=plan();h='<label class="l" for="p">¿Cuánto pesa? <strong id="pv">'+d.peso+' kg</strong></label><input type="range" id="p" min="2" max="60" step="1" value="'+d.peso+'"><div style="text-align:center">'+dogsvg(40+d.peso*1.2).replace("<svg","<svg id=\"pd\" style=\"width:140px;height:140px\"")+'<div class="big" id="pp" style="font-size:1.6rem">'+p[0]+'</div></div>'}
+ if(step===2)h='<label class="l">¿Qué edad tiene?</label><div class="ch-row">'+ch("edad","cachorro","Cachorro","menos de 1 año",dogsvg(50),d.edad==="cachorro")+ch("edad","adulto","Adulto","1 a 7 años",dogsvg(70),d.edad==="adulto")+ch("edad","senior","Senior","8 años o más",dogsvg(64),d.edad==="senior")+'</div>';
+ if(step===3)h='<label class="l">¿Qué tan activo es?</label><div class="ch-row">'+ch("act","bajo","Tranquilo","paseos cortos","",d.act==="bajo")+ch("act","medio","Normal","paseo diario y juego","",d.act==="medio")+ch("act","alto","Muy activo","corre y hace deporte","",d.act==="alto")+'</div>';
+ if(step===4){h='<label class="l">¿Tiene alguna sensibilidad? (puedes elegir varias)</label><div class="ch-row">'+["Piel sensible","Tendencia a subir de peso","Digestión delicada","Alergia a algún alimento"].map(function(s){return ch("sens",s,s,"","",d.sens.indexOf(s)>-1)}).join("")+'</div><label class="l" for="c">¿Qué come hoy?</label><select id="c">'+["Croqueta","Comida casera","BARF crudo","Comida húmeda en lata"].map(function(s){return '<option'+(d.come===s?" selected":"")+'>'+s+'</option>'}).join("")+'</select>'}
+ if(step===5)h='<label class="l">¿Qué receta le gustaría probar?</label><div class="ch-row">'+R.map(function(r,n){return ch("prot",n,r.k,"",'<svg viewBox="0 0 120 90" style="--c1:'+r.c[0]+';--c2:'+r.c[1]+';--t1:'+r.c[2]+';--t2:'+r.c[3]+';--t3:'+r.c[4]+'"><use href="#bowl"/></svg>',+d.prot===n)}).join("")+'</div><label class="l">¿Cómo quieres empezar?</label><div class="ch-row">'+ch("modo","prueba","Plan Prueba","7 días por S/ 69","",d.modo==="prueba")+ch("modo","plan","Directo al plan mensual","entrega cada 14 días","",d.modo==="plan")+'</div>';
+ if(step===6)h='<label class="l" for="m">¿A qué correo te enviamos el resultado?</label><input type="email" id="m" value="'+esc(d.mail)+'" autocomplete="email"><label class="l" for="t">¿Cuál es tu celular?</label><input type="tel" id="t" value="'+esc(d.cel)+'" autocomplete="tel"><p class="note" style="margin-top:10px">Sitio en fase piloto: por ahora no se envían correos ni pedidos.</p>';
+ if(last)h=result();$("qbody").innerHTML=h;
+ if(step===1)$("p").oninput=function(){d.peso=+this.value;$("pv").textContent=d.peso+" kg";$("pp").textContent=plan()[0];var s=(40+d.peso*1.2)/1.2;$("pd").querySelector("use").setAttribute("width",Math.min(s,114));$("pd").querySelector("use").setAttribute("height",Math.min(s,114));$("pd").querySelector("use").setAttribute("x",60-Math.min(s,114)/2);$("pd").querySelector("use").setAttribute("y",60-Math.min(s,114)/2)}}
+function result(){var kg=d.peso,f={bajo:1.2,medio:1.6,alto:2}[d.act];if(d.edad==="cachorro")f=2.2;if(d.edad==="senior")f=Math.min(f,1.4);
+ var g=Math.round(70*Math.pow(kg,.75)*f/1.4/10)*10,p=plan(),r=R[d.prot];
+ var ex=d.sens.length?'<p>Tomaremos en cuenta: '+esc(d.sens.join(", ").toLowerCase())+'.</p>':"";
+ var t=d.modo==="prueba"?"Pedir el Plan Prueba de 7 días: S/ 69":"Pedir mi "+p[0];
+ var msg="Hola Freskan, mi perro "+d.nombre+" ("+d.peso+" kg, "+d.edad+") quiere probar "+r.k+". "+t+".";
+ return '<p>El plan ideal para <strong>'+esc(d.nombre)+'</strong> es el</p><div class="big">'+p[0]+'</div><p>'+p[1]+'</p><div class="sum"><span class="pill">Unos '+g+' g al día</span><span class="pill">'+r.k+'</span><span class="pill">Hoy come: '+esc(d.come.toLowerCase())+'</span></div>'+ex+'<p><a class="btn" target="_blank" rel="noopener" href="'+wa(msg)+'">'+t+'</a></p><p><a href="#planes">Ver todos los planes</a> · <a href="#recetas">Ver recetas</a></p><p class="note">La porción es una estimación y se confirma con asesoría nutricional antes de preparar tu plan.</p><button class="btn alt" id="again" type="button">Armar otro plan</button>'}
+function validar(){
+ if(step===0){d.nombre=$("n").value.trim();d.raza=$("r").value.trim();if(!d.nombre)return "Escribe el nombre de tu perro."}
+ if(step===4)d.come=$("c").value;
+ if(step===6){d.mail=$("m").value.trim();d.cel=$("t").value.trim();if(!/^\S+@\S+\.\S+$/.test(d.mail))return "Escribe un correo válido, por ejemplo nombre@correo.com.";if(d.cel.replace(/\D/g,"").length<9)return "Escribe un celular de 9 dígitos."}
+ return ""}
+$("next").onclick=function(){var e=validar();if(e){$("qerr").textContent=e;return}step++;render()};
+$("back").onclick=function(){if(step>0){validar();step--;render()}};
+$("qbody").onclick=function(e){if(e.target.id==="again"){reset();render();return}
+ var b=e.target.closest(".ch[data-n]");if(!b)return;var n=b.dataset.n,v=b.dataset.v;
+ if(n==="sens"){var i=d.sens.indexOf(v);i>-1?d.sens.splice(i,1):d.sens.push(v)}else d[n]=(n==="prot")?+v:v;
+ if(step===4)d.come=$("c").value;render()};
+render();
+</script>
+</body>
+</html>
